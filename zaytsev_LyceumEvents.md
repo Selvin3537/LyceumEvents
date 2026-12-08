@@ -31,9 +31,9 @@
 - _ ??? _
 ### [Инструменты разработки и информация о базе данных]
 - _Среда разработки:_ Git/GitHub 
-- _Frontend:_ HTML, javascript, css,
-- _Backend:_ Python, фреймворк - Django.
-- _Data Base:_ PostgreSQL > Хорошо подходит для Python и Django.
+- _Frontend:_ HTML, javascript, css
+- _Backend:_ Python, фреймворк - Django
+- _Data Base:_ PostgreSQL -> хорошо подходит для Python и Django
 ### [Этапы разработки]
 
 ### [Возможные риски]
